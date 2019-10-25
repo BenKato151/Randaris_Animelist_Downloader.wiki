@@ -6,5 +6,5 @@ Here you can see a step by step guide with pictures.
   * [Chrome](/)
   * [Firefox](/)
 2. English Wiki
-  * [Chrome](/)
-  * [Firefox](/)
+  * [Chrome](https://github.com/BenKato151/Randaris_Animelist_Downloader/wiki/En-Tutorial-Chrome)
+  * [Firefox](https://github.com/BenKato151/Randaris_Animelist_Downloader/wiki/En-Tutorial-Firefox)
