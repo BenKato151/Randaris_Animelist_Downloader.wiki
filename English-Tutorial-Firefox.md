@@ -1,6 +1,6 @@
 ### Installation
 
-* Download the file "Firefox_Randaris_Animelist_Downloader.zip".
+* Download the file "[Firefox_Randaris_Animelist_Downloader.zip](https://github.com/BenKato151/Randaris_Animelist_Downloader/releases/tag/version01-firefox)".
 
 * Now type into the URL field "about:debugging#/runtime/this-firefox" and click on "Load Temporary Add-on". 
 **WARNING!** 
