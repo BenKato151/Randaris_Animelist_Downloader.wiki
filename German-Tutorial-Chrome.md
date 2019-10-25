@@ -12,7 +12,7 @@
 
 Jetzt ist die Erweiterung installiert!
 
-#### Downlade deine Animeliste
+#### Downloade deine Animeliste
 
 * Du gehst jetzt auf deine Animeliste. Klicke nun auf das erscheinende Icon.
 * Optional kannst du der Datei einen Namen geben, ansonsten heißt die Datei "Randaris-Animeliste.csv".
