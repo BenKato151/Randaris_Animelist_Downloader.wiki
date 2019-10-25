@@ -1,5 +1,5 @@
 ### Installation
-* Lade die Datei "Chrome_Randaris_Animelist_Downloader.zip" herunter und entpacke das zip Archiv in einen neuen Ordner, den erstellen musst (entpacken nach /Name).
+* Lade die Datei "[Chrome_Randaris_Animelist_Downloader.zip](https://github.com/BenKato151/Randaris_Animelist_Downloader/releases/tag/version01-chrome)" herunter und entpacke das zip Archiv in einen neuen Ordner, den erstellen musst (entpacken nach /Name).
 
 * Wie du im Bild sehen kannst, musst du in das URL-Feld "chrome://extensions/" eingeben und Enter drücken!
 ![erster schritt](https://imgur.com/OnPHMr9.png)
