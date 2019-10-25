@@ -15,4 +15,4 @@ After a restart of Firefox the add-on must be reinstalled!
 * You are now on your animelist. You click on the icon that has now appeared.
 * Optionally you can give the file a name, otherwise the file is called "Randaris Animeliste.csv".
 * The download starts and you have successfully downloaded your animelist! :)
-![third step](https://imgur.com/xH6xxZ9)
+![third step](https://imgur.com/xH6xxZ9.png)
