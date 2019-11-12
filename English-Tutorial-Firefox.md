@@ -10,6 +10,11 @@ After a restart of Firefox the add-on must be reinstalled!
 * Then select the zip archive you downloaded. Now the installed add-on appears in the tab!
 ![second step](https://imgur.com/0E3SINA.png)
 
+### complete installation
+* Go to the [Addon management of Firefox](addons.mozilla.org/addon/randaris-animelist-downloader/)
+Click Add Firefox.
+The addon is permanently installed.
+
 ### Download your Animeliste
 
 * You are now on your animelist. You click on the icon that has now appeared.
