@@ -8,7 +8,7 @@
 ![zweiter Schritt](https://imgur.com/7UHY98C.png)
 
 ### Vollständige Installation
-* Gehe auf die [Addon-Verwaltung von Firefox](https://www.addons.mozilla.org/addon/randaris-animelist-downloader/)
+* Gehe auf die [Addon-Verwaltung von Firefox](https://addons.mozilla.org/addon/randaris-animelist-downloader/)
 Klicke auf Firefox hinzufügen.
 Das Addon ist dauerhaft installiert.
 
