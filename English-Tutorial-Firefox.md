@@ -1,4 +1,4 @@
-### Installation
+### Temporary Installation
 
 * Download the file "[Firefox_Randaris_Animelist_Downloader.zip](https://github.com/BenKato151/Randaris_Animelist_Downloader/releases/tag/version01-firefox)".
 
@@ -10,7 +10,7 @@ After a restart of Firefox the add-on must be reinstalled!
 * Then select the zip archive you downloaded. Now the installed add-on appears in the tab!
 ![second step](https://imgur.com/0E3SINA.png)
 
-### complete installation
+### Complete Installation
 * Go to the [Addon management of Firefox](https://addons.mozilla.org/addon/randaris-animelist-downloader/)
 Click Add Firefox.
 The addon is permanently installed.
